@@ -34,47 +34,47 @@ Trước khi bắt đầu cài đặt, bạn cần phải thực hiện **Opt-ou
 
 Bước 1: Sau khi tải ứng dụng, chọn `Privacy Setting`
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B01.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B01.jpeg)
 
 Bước 2: Chọn `Add Subscription`
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B02.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B02.jpeg)
 
 Bước 3: Đặt tên tùy chọn vào trường `Name`, sau đó điền địa chỉ https://raw.githubusercontent.com/bigdargon/hostsVN/master/filters/adservers-all.txt vào trường `URL` và nhấn nút `Done`
 
 > Ngoài ra, thêm link https://raw.githubusercontent.com/bigdargon/hostsVN/master/source/OTA.txt nếu bạn muốn **chặn cập nhật**. Lưu ý, việc chặn cập nhật sẽ làm bạn **không** tải được các ứng dụng gốc của iOS (từ nhà phát triển tên Apple) như Facetime, Music, Watch,...
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B03.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B03.jpeg)
 
 Và đợi một lát để ứng dụng tải tập tin `hosts` vào
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B03-1.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B03-1.jpeg)
 
 Bước 4: Adguard hiện như hình là đã thêm thành công
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B04.jpeg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B04.jpeg)
 
 ## Bật VPN của Adguard Pro
 
 Bước 5: Sau đã thêm danh sách vào ứng dụng, bật công tắc tại dòng `Status` như hình
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B05.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B05.jpg)
 
 Bước 6: Chọn `Allow` hoặc `Cho phép` tại popup hiện lên để tiến hành cho phép ứng dụng thêm VPN
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B06.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B06.jpg)
 
 Bước 7: iOS chuyển sang mục VPN để tiến hành thêm VPN, sau khi hoàn tất iOS sẽ chuyển trở về Adguard Pro
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B07.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B07.png)
 
 Bước 8: Sau khi trở về ứng dụng, bật tại mục `Status` như hình là thành công
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B08.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B08.jpg)
 
 Bước 8.1: Sau khi trở lại màn hình chính của ứng dụng, chọn `Advanced Settings` > bật `Restart when Network Changes` như hình để `VPN` tự khởi động mỗi khi thiết bị đổi mạng truy cập
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B08-1.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B08-1.jpg)
 
 ## Bộ lọc Adguard cài sẵn
 
@@ -104,13 +104,13 @@ Một số vẫn còn sử dụng phiên bản cũ v1.2.1, copy danh sách tên 
 
 Bước 12: Tại màn hình chính, nhấn vào vị trí được đánh dấu trên hình
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B12.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B12.jpg)
 
 Bước 13: Kế tiếp trở lại ứng dụng muốn báo lỗi, thực hiện thao tác và chụp ảnh màn hình lỗi để đính kèm khi báo lỗi. Sau đó trở về ứng dụng Adguard Pro và chụp phần log tô màu đỏ như hình
 
 Màu `xanh` có nghĩa là tên miền được đưa vào danh sách loại từ, màu `đỏ` là đã bị chặn và màu `vàng` là ứng dụng chỉ đánh dấu Tracker (không chặn). Log chỉ có ý nghĩa theo dõi chứ không gây ảnh hưởng gì.
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_Pro_B13.png)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_Pro_B13.png)
 
 Bước 14: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues để tiến hành báo lỗi, bạn ghi càng chi tiết càng tốt để quá trình xử lý lỗi được nhanh hơn!
 
@@ -120,27 +120,27 @@ Bước 14: Đến địa chỉ https://github.com/bigdargon/hostsVN/issues đ�
 
 Bước 1: Tại màn hình chính chọn `Filters`
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_B01.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_B01.jpg)
 
 Bước 2: Chọn `Edit` tại giao diện kết tiếp
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_B02.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_B02.jpg)
 
 Bước 3: Với các bộ lọc mặc định đã được bật, chỉ cần bật thêm 4 bộ lọc `AdGuard Annoyances filter` (Chặn bớt popup thông báo không cần thiết), `Adblock Warning Removal list` (Chặn cảnh báo khi bạn dùng Adblock), `Anti-Facebook List` (chặn theo dõi Facebook) và `ABPVN list` (Bộ lọc cho các trang của VN) nữa là đủ
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_B03.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_B03.jpg)
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_B03-1.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_B03-1.jpg)
 
 > Nếu bạn muốn quảng cáo hữu ích được hiển thị nhằm giúp họ có khoản doanh thu từ quảng cáo để duy trì trang web, bạn có thể bật thêm bộ lọc `Filter unblocking search ads and self-promotion`. Bạn muốn chặn hoàn toàn thì không cần bật bộ lọc này!
 
 Bước 4: Đợi một lát để ứng dụng để tải về
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_B04.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_B04.jpg)
 
 Ứng dụng hiển thị như hình là đã hoàn tất
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_B04-1.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_B04-1.jpg)
 
 > Theo kinh nghiệm cá nhân của mình, sử dụng 8 bộ lọc này là sạch sẽ hoàn toàn quảng cáo khi dùng `Safari` để lướt web, xem phim, nghe nhạc,...
 
@@ -150,18 +150,18 @@ Sau khi bật bộ lọc hoàn tất, bạn cần phải kích hoạt bộ lọc
 
 Bước 5: Vào phần cài đặt của iOS, chọn `Safari`
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_B05.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_B05.jpg)
 
 Bước 6: Tại tab `GENARAL` (`CÀI ĐẶT CHUNG`), chọn `Content Blockers` (`Trình chặn nội dung`)
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_B06.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_B06.jpg)
 
 Bước 7: Bật `Adguard Pro` tại tab `ALLOW THESE CONTENT BLOCKERS:` (`CHO PHÉP TRÌNH CHẶN NỘI DUNG SAU:`)
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_B07.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_B07.jpg)
 
 ## Cập nhật bộ lọc
 
 Bước 8: Nếu bạn bật tính năng `Background App Refresh` của iOS thì ứng dụng sẽ tự động cập nhật, hoặc chọn `Check for Updates` để cập nhật thủ công
 
-![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/wiki/AdguardProV3/img_Adguard_B08.jpg)
+![](https://raw.githubusercontent.com/bigdargon/hostsVN-html/master/wiki/AdguardProV3/img_Adguard_B08.jpg)
